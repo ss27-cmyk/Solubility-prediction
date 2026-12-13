@@ -138,8 +138,8 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/YOUR_USERNAME/aqueous-solubility-predictor.git
-cd aqueous-solubility-predictor
+git clone https://github.com/ss27-cmyk/Solubility-prediction.git
+cd Solubility-prediction
 
 Install dependencies:
 
